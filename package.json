@@ -2,6 +2,8 @@
   "name": "trello-mcp",
   "version": "0.1.0",
   "private": true,
+  "description": "Standalone Firebase-hosted Trello MCP connector for multi-client board automation.",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "setup": "npm --prefix functions run setup",
     "setup:dry-run": "npm --prefix functions run setup -- --dry-run",

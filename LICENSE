@@ -1,0 +1,39 @@
+Trello MCP Source-Available Use License
+Version 1.0
+
+Copyright (c) 2026 DenisLo-master. All rights reserved.
+
+This repository is public for transparency and use, but it is not open source.
+
+Permission is granted, free of charge, to any person or organization obtaining
+a copy of this software to:
+
+1. view, clone, copy, install, run, and deploy the unmodified software;
+2. use the unmodified software with their own Trello, Firebase, and MCP client
+   accounts and credentials;
+3. make backup copies required to use or deploy the unmodified software.
+
+Configuration is allowed. Providing environment variables, secrets, project
+identifiers, client tokens, Firebase settings, Trello credentials, and other
+runtime configuration needed to operate the software is not considered a
+modification of the software.
+
+Except as expressly permitted above, you may not:
+
+1. modify the source code or create derivative works;
+2. publish, distribute, sublicense, sell, rent, lease, or otherwise provide
+   modified versions of the software to any third party;
+3. remove or alter copyright, license, or attribution notices;
+4. use the project name, repository owner name, or trademarks to imply
+   endorsement without written permission.
+
+No rights are granted under this license except those stated above. Any use
+outside these terms requires prior written permission from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

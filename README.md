@@ -4,6 +4,12 @@ Standalone remote MCP connector for Trello, published on Firebase and designed
 to serve multiple independent Trello projects through separate MCP client
 tokens.
 
+Suggested GitHub description:
+
+```text
+Standalone Firebase-hosted Trello MCP connector for multi-client board automation.
+```
+
 ## Goal
 
 Expose safe, agent-friendly Trello tools for reading boards/lists/cards,
@@ -68,3 +74,12 @@ npm --prefix functions run serve
 ```bash
 firebase deploy --only functions
 ```
+
+## License
+
+This is a public source-available repository. You may use and deploy the
+unmodified software with your own Trello, Firebase, and MCP client
+configuration. You may not modify, redistribute, or publish derivative versions
+without written permission.
+
+See [LICENSE](LICENSE).

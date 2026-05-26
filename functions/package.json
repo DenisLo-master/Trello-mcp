@@ -2,6 +2,8 @@
   "name": "trello-mcp-functions",
   "version": "0.1.0",
   "private": true,
+  "description": "Firebase Cloud Functions runtime for the standalone Trello MCP connector.",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "lib/index.js",
   "engines": {
     "node": "20"
