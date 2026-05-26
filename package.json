@@ -1,0 +1,12 @@
+{
+  "name": "trello-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix functions run setup",
+    "setup:dry-run": "npm --prefix functions run setup -- --dry-run",
+    "test": "npm --prefix functions run test -- --runInBand",
+    "typecheck": "npm --prefix functions run typecheck",
+    "build": "npm --prefix functions run build"
+  }
+}
